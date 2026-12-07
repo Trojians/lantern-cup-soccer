@@ -1,8 +1,8 @@
 # SUBMIT.md — Lantern Cup (best-soccer-game-20261207-1600)
 
 > Status: BUILT, PUSHED, NOT SUBMITTED. Repo live at
-> https://github.com/Trojians/lantern-cup-soccer (tip a7e997f0, verified
-> via ls-remote — see step 0). Bundle NOT yet made, kit check NOT yet run; both stay with the main chat
+> https://github.com/Trojians/lantern-cup-soccer (main tip verified via
+> ls-remote — see step 0). Bundle NOT yet made, kit check NOT yet run; both stay with the main chat
 > (steps 1–2 below).
 > Deadline: 2026-12-09 00:00 CST (2026-12-08T16:00:00Z). Blind rounds run;
 > nothing is judged at submit time. Next round cutoff 2026-12-07T22:00:00Z
